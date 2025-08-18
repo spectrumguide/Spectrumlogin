@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+ <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
 <meta name="description" content="Step-by-step guide on how to login my Spectrum email account. Learn everything about spectrum email login my account with ease." />
 <meta name="keywords" content="spectrum email login my account, spectrum email login, login spectrum email, spectrum account login" />
 <title>How To Login My Spectrum Email Account</title>
@@ -127,6 +128,70 @@
       font-size: 1rem;
     }
   }
+  
+  
+  .service-section {
+      max-width: 1200px;
+      margin: 50px auto;
+      padding: 40px 20px;
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      animation: fadeInUp 1s ease-in-out;
+    }
+
+    .service-box {
+      flex: 1 1 calc(33% - 30px);
+      background: #fff;
+      border-right: 5px solid #4a90e2;
+      padding: 30px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+
+    .service-box:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+      border-right-color: #7b61ff;
+    }
+
+    .service-icon {
+      font-size: 36px;
+      color: #4a90e2;
+      margin-bottom: 15px;
+    }
+
+    .service-title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .service-description {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .service-box {
+        flex: 1 1 100%;
+      }
+    }
 </style>
 </head>
 <body>
@@ -143,6 +208,33 @@
   <h2>How To Login My Spectrum Email Account</h2>
   <p>Discover the easiest and most secure way to access your Spectrum email. Whether you are new or returning, this guide will walk you through every step of spectrum email login my account, ensuring you stay connected without hassle.</p>
 </section>
+
+
+<section class="service-section">
+    <div class="service-box">
+      <div class="service-icon"><i class="fas fa-envelope"></i></div>
+      <div class="service-title">Spectrum Email Login</div>
+      <div class="service-description">
+        Easily access your Spectrum email account using secure login. Check emails, manage settings, and more.
+      </div>
+    </div>
+
+    <div class="service-box">
+      <div class="service-icon"><i class="fas fa-user-circle"></i></div>
+      <div class="service-title">My Account</div>
+      <div class="service-description">
+        Manage your Spectrum account with ease. View billing details, service plans, and personal settings.
+      </div>
+    </div>
+
+    <div class="service-box">
+      <div class="service-icon"><i class="fas fa-cogs"></i></div>
+      <div class="service-title">Service Customization</div>
+      <div class="service-description">
+        Customize your services, upgrade plans, and explore new features with one simple dashboard.
+      </div>
+    </div>
+  </section>
 
 <main class="container" role="main">
   <h3>Introduction</h3>
